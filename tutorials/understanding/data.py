@@ -58,3 +58,6 @@ def model(xb):
 bs = 64 # batch size
 
 xb = x_train[0:bs]
+preds = model(xb) 
+preds[0], preds.shape
+print(preds[0], preds.shape)

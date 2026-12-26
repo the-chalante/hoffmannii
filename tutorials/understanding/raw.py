@@ -1,25 +1,7 @@
 
 
 
-# Deserializing
 
-import pickle 
-import gzip 
-
-with gzip.open((PATH / FILENAME).as_posix(), "rb") as f:
-    ((x_train, y_train), (x_valid, y_valid), _) = pickle.load(f, encoding="latin-1")
-
-# PyTorch
-
-import torch 
-x_train, y_train, x_valid, y_valid = map(
-    torch.tensor, (x_train, y_train, x_valid, y_valid)
-)
-n, c = x_train.shape
-
-print(x_train, y_train)
-print(x_train.shape)
-print(y_train.min(), y_train.max())
 
 # Dependencies
 import torch
